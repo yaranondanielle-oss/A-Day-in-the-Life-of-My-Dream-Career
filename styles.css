@@ -1,0 +1,43 @@
+#wrapper {
+    background-color: #ffffff;
+    width: 50%;
+    margin: auto;
+}
+header {
+    background-color: #0a1049;
+    text-align: center;
+    padding: 15px;
+}
+h1 {
+    color: white;
+}
+#tagline {
+    color: white;
+}
+h2 {
+    margin-left: 30px;
+}
+p {
+    padding-left: 30px;
+    padding-right: 30px;
+    font-family:Georgia, 'Times New Roman', Times, serif;
+}
+nav {
+    background-color: white;
+    float: right;
+    position: relative;
+    width: 50%;
+    margin: 30px;
+}
+video {
+    margin-left: 20px;
+}
+li {
+    padding-bottom: 5px;
+}
+footer {
+    background-color: #0a1049;
+    text-align: center;
+    padding: 7px;
+    color: white;
+}
